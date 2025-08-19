@@ -1,0 +1,17 @@
+# 数据库配置
+database:
+  type: mysql  # mysql/postgresql
+  host: 127.0.0.1
+  port: 3306
+  user: root
+  password: yourpassword
+  database: tethrnet
+  echo: false  # 是否输出SQL日志
+  pool_size: 5
+  max_overflow: 10
+
+# 应用配置
+app:
+  debug: false
+  secret_key: your-secret-key
+  token_expire: 86400  # token过期时间(秒)
